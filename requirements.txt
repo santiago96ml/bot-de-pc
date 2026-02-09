@@ -1,0 +1,13 @@
+openai
+python-dotenv
+gradio
+SpeechRecognition
+pydub
+selenium
+webdriver-manager
+pyautogui
+scipy
+numpy
+opencv-python
+pyaudio
+requests

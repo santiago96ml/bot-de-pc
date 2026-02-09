@@ -1,0 +1,7 @@
+2026/02/09-10:34:07.860 5a6c Reusing MANIFEST C:\Users\merca\OneDrive\Desktop\Bot_LinkedIn\chrome_profile_personal\Default\IndexedDB\https_app.zoom.us_0.indexeddb.leveldb/MANIFEST-000001
+2026/02/09-10:34:07.861 5a6c Recovering log #3
+2026/02/09-10:34:07.861 5a6c Reusing old log C:\Users\merca\OneDrive\Desktop\Bot_LinkedIn\chrome_profile_personal\Default\IndexedDB\https_app.zoom.us_0.indexeddb.leveldb/000003.log 
+2026/02/09-10:34:07.872 64b8 Level-0 table #5: started
+2026/02/09-10:34:07.873 64b8 Level-0 table #5: 7151 bytes OK
+2026/02/09-10:34:07.874 64b8 Delete type=0 #3
+2026/02/09-10:34:07.875 904 Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)
